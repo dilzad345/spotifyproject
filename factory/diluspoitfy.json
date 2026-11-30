@@ -1,0 +1,16 @@
+{
+	"name": "diluspoitfy",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "392a33c6-79a8-4882-83af-07b8258eb74a",
+		"tenantId": "ae07d65f-0cef-4101-9d6e-48f87511a1c5"
+	}
+}
